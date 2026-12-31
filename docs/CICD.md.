@@ -1,0 +1,20 @@
+1 Code push
+Developer pushes changes to GitHub.
+
+2 Continuous integration
+GitHub Actions builds the application using Maven and runs tests.
+
+3 Containerization
+Docker builds the Spring Boot application image.
+
+4 Image publishing
+Docker image is pushed to Docker Hub.
+
+5 Continuous deployment
+GitHub Actions connects to AWS EC2 through SSH.
+
+6 Application deployment
+EC2 pulls the latest image and starts the container.
+
+7 Verification
+Verify that the application endpoint responds successfully.
